@@ -105,3 +105,19 @@ Purpose of the Document: Highlight the role of drones (UAVs) in modernizing wast
 * Suggestions for scaling the project across India.
 * Exploring additional functionalities like pothole detection, air quality monitoring, and reporting on illegal dumping.
 * Encouraging public-private partnerships to drive technological adoption.
+
+# References
+
+1. Privacy in mini-drone based video surveillance by Margherita Bonetto, Pavel Korshunov, Korshunov, Ramponi, IEEE_2015
+https://www.researchgate.net/publication/305195014_Privacy_in_mini-drone_based_video_surveillance
+
+2. Drone classification and identification system by phenome analysis using data mining techniques by Mais Nijim, Nikhil Mantrawadi published on May 2016 at HST IEEE.
+https://ieeexplore.ieee.org/document/7568949
+
+3. Rise of Mini-Drones: Applications and Issues by Zhongli Liu, Zupei Li, Benyaun Liu, Xinwen Fu published at Pamco'15 china.
+https://www.researchgate.net/publication/300494110_Rise_of_Mini-Drones
+
+4. Drone Small Cells in the Clouds: Design, Deployment and Performance Analysis by Mohammad Mozaffari, Walid Saad, Mehdi Bennis and Merouane Debbah published on 2015 at IEEE conference
+https://www.researchgate.net/publication/304415308_Drone_Small_Cells_in_the_Clouds_Design_Deployment_and_Performance_Analysis
+
+5. Ministry of Civil Aviation, Government of India. "Drone Ecosystem in India: Drone Rules 2021" - Provides details on drone regulations and how they align with the Digital India mission. https://legalaffairs.gov.in/sites/default/files/Civil%20Aviation%20Regulatory%20Landscape%20of%20Indian%20Drone%20Ecosystem%20red.pdf
